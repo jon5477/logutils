@@ -114,24 +114,54 @@ public class NettyAppender extends AbstractOutputStreamAppender<AbstractSocketMa
 			return advertise;
 		}
 
+		public B setAdvertise(boolean advertise) {
+			this.advertise = advertise;
+			return asBuilder();
+		}
+
 		public int getConnectTimeoutMillis() {
 			return connectTimeoutMillis;
+		}
+
+		public B setConnectTimeoutMillis(int connectTimeoutMillis) {
+			this.connectTimeoutMillis = connectTimeoutMillis;
+			return asBuilder();
 		}
 
 		public int getWriterTimeoutMillis() {
 			return writerTimeoutMillis;
 		}
 
+		public B setWriterTimeoutMillis(int writerTimeoutMillis) {
+			this.writerTimeoutMillis = writerTimeoutMillis;
+			return asBuilder();
+		}
+
 		public String getHost() {
 			return host;
+		}
+
+		public B setHost(String host) {
+			this.host = host;
+			return asBuilder();
 		}
 
 		public int getPort() {
 			return port;
 		}
 
+		public B setPort(int port) {
+			this.port = port;
+			return asBuilder();
+		}
+
 		public Protocol getProtocol() {
 			return protocol;
+		}
+
+		public B setProtocol(Protocol protocol) {
+			this.protocol = protocol;
+			return asBuilder();
 		}
 
 		public SslConfiguration getSslConfiguration() {
@@ -140,6 +170,11 @@ public class NettyAppender extends AbstractOutputStreamAppender<AbstractSocketMa
 
 		public boolean getImmediateFail() {
 			return immediateFail;
+		}
+
+		public B setImmediateFail(boolean immediateFail) {
+			this.immediateFail = immediateFail;
+			return asBuilder();
 		}
 
 		public B withAdvertise(final boolean advertise) {
@@ -206,12 +241,27 @@ public class NettyAppender extends AbstractOutputStreamAppender<AbstractSocketMa
 			return reconnectDelayMillis;
 		}
 
+		public B setReconnectDelayMillis(int reconnectDelayMillis) {
+			this.reconnectDelayMillis = reconnectDelayMillis;
+			return asBuilder();
+		}
+
 		public int getBufferLowWaterMark() {
 			return bufferLowWaterMark;
 		}
 
+		public B setBufferLowWaterMark(int bufferLowWaterMark) {
+			this.bufferLowWaterMark = bufferLowWaterMark;
+			return asBuilder();
+		}
+
 		public int getBufferHighWaterMark() {
 			return bufferHighWaterMark;
+		}
+
+		public B setBufferHighWaterMark(int bufferHighWaterMark) {
+			this.bufferHighWaterMark = bufferHighWaterMark;
+			return asBuilder();
 		}
 
 		public SocketOptions getSocketOptions() {
@@ -220,6 +270,11 @@ public class NettyAppender extends AbstractOutputStreamAppender<AbstractSocketMa
 
 		public String getBufFileName() {
 			return bufFileName;
+		}
+
+		public B setBufFileName(String bufFileName) {
+			this.bufFileName = bufFileName;
+			return asBuilder();
 		}
 	}
 

@@ -31,31 +31,31 @@
 		<maven.compiler.target>17</maven.compiler.target>
 		<maven.compiler.release>17</maven.compiler.release>
 		<!-- Test Dependency Versions -->
-		<junit.version>5.12.2</junit.version>
-		<mockito.version>5.17.0</mockito.version>
+		<junit.version>6.1.3</junit.version>
+		<mockito.version>5.25.0</mockito.version>
 		<!-- Dependency Versions -->
-		<log4j.version>2.24.3</log4j.version>
-		<netty.version>4.2.0.Final</netty.version>
-		<jackson.version>2.18.3</jackson.version>
+		<log4j.version>2.26.1</log4j.version>
+		<netty.version>4.2.22.Final</netty.version>
+		<jackson.version>2.23.1</jackson.version>
 		<!-- Optional Dependency Versions -->
-		<async-http-client.version>3.0.2</async-http-client.version>
-		<apache.hc5.version>5.4.4</apache.hc5.version>
-		<gson.version>2.10.1</gson.version>
-		<sentry.version>8.8.0</sentry.version>
+		<async-http-client.version>3.0.15</async-http-client.version>
+		<apache.hc5.version>5.7</apache.hc5.version>
+		<gson.version>2.15.0</gson.version>
+		<sentry.version>8.69.1</sentry.version>
 		<!-- Plugin versions -->
-		<enforcer.plugin.version>3.5.0</enforcer.plugin.version>
-		<versions.plugin.version>2.18.0</versions.plugin.version>
-		<clean.plugin.version>3.4.1</clean.plugin.version>
-		<resources.plugin.version>3.3.1</resources.plugin.version>
-		<dependency.plugin.version>3.8.1</dependency.plugin.version>
-		<compiler.plugin.version>3.14.0</compiler.plugin.version>
-		<jacoco.plugin.version>0.8.13</jacoco.plugin.version>
-		<jar.plugin.version>3.4.2</jar.plugin.version>
-		<surefire.plugin.version>3.5.3</surefire.plugin.version>
-		<failsafe.plugin.version>3.5.3</failsafe.plugin.version>
-		<install.plugin.version>3.1.4</install.plugin.version>
-		<deploy.plugin.version>3.1.4</deploy.plugin.version>
-		<site.plugin.version>3.21.0</site.plugin.version>
+		<enforcer.plugin.version>3.7.0</enforcer.plugin.version>
+		<versions.plugin.version>2.23.0</versions.plugin.version>
+		<clean.plugin.version>3.5.0</clean.plugin.version>
+		<resources.plugin.version>3.5.0</resources.plugin.version>
+		<dependency.plugin.version>3.11.0</dependency.plugin.version>
+		<compiler.plugin.version>3.16.0</compiler.plugin.version>
+		<jacoco.plugin.version>0.8.16</jacoco.plugin.version>
+		<jar.plugin.version>3.5.1</jar.plugin.version>
+		<surefire.plugin.version>3.6.1</surefire.plugin.version>
+		<failsafe.plugin.version>3.6.1</failsafe.plugin.version>
+		<install.plugin.version>3.2.0</install.plugin.version>
+		<deploy.plugin.version>3.2.0</deploy.plugin.version>
+		<site.plugin.version>3.22.0</site.plugin.version>
 		<checker-qual.version>3.49.2</checker-qual.version>
 		<error-prone.version>2.37.0</error-prone.version>
 	</properties>
@@ -113,6 +113,7 @@
 		<dependency>
 			<groupId>org.jspecify</groupId>
 			<artifactId>jspecify</artifactId>
+			<version>1.0.1</version>
 		</dependency>
 		<dependency>
 			<groupId>org.apache.logging.log4j</groupId>
@@ -121,7 +122,7 @@
 		<dependency>
 			<groupId>jakarta.activation</groupId>
 			<artifactId>jakarta.activation-api</artifactId>
-			<version>2.1.3</version>
+			<version>2.1.4</version>
 		</dependency>
 		<dependency>
 			<groupId>com.sun.activation</groupId>
